@@ -53,9 +53,9 @@ const PRODUCTOS_RESPALDO = [
     id: 4,
     nombre: "Conjunto con Pollera",
     categoria: "conjuntos",
-    precio: 32000,
+    precio: 22900,
     descripcion: "Corpiño triángulo de encaje, colaless y faldita liviana traslúcida en talle 90.",
-    imagen: "imgfoto9",
+    imagen: ["imgfoto9","imgfoto69"],
     talles: ["90"],
     colores: [
       { nombre: "Negro", hex: "#222222" },
@@ -68,17 +68,19 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 5,
-    nombre: "Conjunto Negro de Encaje",
+    nombre: "Conjunto de Encaje",
     categoria: "conjuntos",
     precio: 33500,
-    descripcion: "Conjunto negro de encaje bordado con breteles y tiras regulables en talle 100.",
-    imagen: "imgfoto10",
-    talles: ["100"],
+    descripcion: "Conjunto con portaligas en color bordo en talle 90, y en negro en talle 100",
+    imagen: ["imgfoto10", "imgfoto44"],
+    talles: ["90", "100"],
     colores: [
+      { nombre: "Bordó", hex: "#6e2330" },
       { nombre: "Negro", hex: "#1e1e1e" }
     ],
     stockPorVariante: {
-      "Negro|100": 5
+      "Bordó|90": 1,
+      "Negro|100": 1
     }
   },
   {
@@ -98,17 +100,17 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 7,
-    nombre: "Conjunto Rosa Encaje",
+    nombre: "Conjunto Fucsia de Encaje",
     categoria: "conjuntos",
-    precio: 31000,
-    descripcion: "Conjunto en tono rosa con encaje floral y breteles regulables en talle 95.",
+    precio: 12600,
+    descripcion: "Conjunto en tono fucsia con encaje floral y breteles regulables en talle 95.",
     imagen: "imgfoto12",
     talles: ["95"],
     colores: [
-      { nombre: "Rosa", hex: "#f04d8c" }
+      { nombre: "Fucsia", hex: "#e04581" }
     ],
     stockPorVariante: {
-      "Rosa|95": 5
+      "Rosa|95": 1
     }
   },
   {
@@ -128,17 +130,17 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 9,
-    nombre: "conjunto Blanco Transparente",
+    nombre: "Conjunto Blanco de Encaje",
     categoria: "conjuntos",
-    precio: 20000,
-    descripcion:"Conjunto blanco transaparente con detalles de encaje y tiras ajustables en talle 95",
+    precio: 23000,
+    descripcion:"Conjunto con detalles de encaje y con arco en talle 95",
     imagen: "imgfoto14",
     talles: ["95"],
     colores: [
       { nombre: "Blanco", hex: "#f7f7f7"}
     ],
     stockPorVariante: {
-      "Blanco|95": 2
+      "Blanco|95": 1
     }
   },
   {
@@ -160,96 +162,616 @@ const PRODUCTOS_RESPALDO = [
     id: 11,
     nombre: "Pijama de Tela suave Negro",
     categoria: "pijamas",
-    precio: 17000,
-    descripcion: "Pijama de tela suave en color negro en talle 90 y 100",
+    precio: 16000,
+    descripcion: "Pijama de tela suave en color negro en talle 90",
     imagen: "imgfoto16",
-    talles: ["90", "100"],
+    talles: ["90"],
     colores: [
       { nombre: "Negro", hex: "#000000" }
     ],
     stockPorVariante: {
-      "Negro|90": 2,
-      "Negro|100": 2
+      "Negro|90": 1
     }
   },
   {
     id: 12,
     nombre: "Pijama de Tela suave Blanco",
     categoria: "pijamas",
-    precio: 17000,
-    descripcion: "Pijama de tela suave en color blanco en talle 90 y 100",
+    precio: 11000,
+    descripcion: "Pijama de tela suave en color blanco en talle 95",
     imagen: "imgfoto17",
-    talles: ["90", "100"],
+    talles: ["95"],
     colores: [
       { nombre: "Blanco", hex: "#f7f7f7" }
     ],
     stockPorVariante: {
-      "Blanco|90": 2,
-      "Blanco|100": 2
+      "Blanco|95": 1
     }
   },
   {
     id: 13, 
     nombre: "Pijama de Tela suave Rosa",
     categoria: "pijamas",
-    precio: 17000,
-    descripcion: "Pijama de tela suave en color rosa en talle 90 y 100",
+    precio: 11000,
+    descripcion: "Pijama de tela suave en color rosa en talle 95",
     imagen: "imgfoto18",
-    talles: ["90", "100"],
+    talles: ["95"],
     colores: [
-      { nombre: "Rosa", hex: "#f04d8c" }
+      { nombre: "Rosa", hex: "#df80a4" }
     ],
     stockPorVariante: {
-      "Rosa|90": 2,
-      "Rosa|100": 2
+      "Rosa|95": 1
     } 
   },
   {
     id: 14,
     nombre: "Pijama de Tela suave Amarillo Claro",
     categoria: "pijamas",
-    precio: 17000,
-    descripcion: "Pijama de tela suave en color amarillo claro en talle 90 y 100",
+    precio: 11000,
+    descripcion: "Pijama de tela suave en color amarillo claro en talle 95",
     imagen: "imgfoto19",
-    talles: ["90", "100"],
+    talles: ["95"],
     colores: [
       { nombre: "Amarillo Claro", hex: "#ffdb63" }
     ],
     stockPorVariante: {
-      "Amarillo Claro|90": 2,
-      "Amarillo Claro|100": 2
+      "Amarillo Claro|95":1
     }
   },
   {
     id: 15,
-    nombre: "Conjunto de Encaje Azul Marino",
+    nombre: "Conjunto de Encaje",
     categoria: "conjuntos",
-    precio: 32000,
-    descripcion: "Conjunto de encaje azul marino con detalles delicados y tiras ajustables en talle 105",
-    imagen: "imgfoto20",
+    precio: 17900,
+    descripcion: "Conjunto de encaje azul marino y verde militar en talle 105",
+    imagen: ["imgfoto20","imgfoto21"],
     talles: ["105"],
     colores: [
-      { nombre: "Azul Marino", hex: "#003366" }
+      { nombre: "Azul Marino", hex: "#003366" },
+      { nombre: "Verde Militar", hex: "#419241" }
     ],
     stockPorVariante: {
-      "Azul Marino|105": 2
-    }   
+      "Azul Marino|105": 1,
+      "Verde Militar|105": 1
+    }
   },
   {
-    id: 16,
-    nombre: "Conjunto de Encaje Verde Militar",
+    id: 17,
+    nombre: "Conjunto de Algodon Verde Militar",
     categoria: "conjuntos",
-    precio: 32000,
-    descripcion: "Conjunto de encaje verde militar con detalles delicados y tiras ajustables en talle 110",
-    imagen: "imgfoto21",
-    talles: ["110"],
+    precio: 16500,
+    descripcion: "Conjunto de algodón verde militar con detalles delicados y tiras ajustables en talle 100",
+    imagen: "imgfoto22",
+    talles: ["100"],
     colores: [
-      { nombre: "Verde Militar", hex: "#228B22" }
+      { nombre: "Verde Militar", hex: "#419241" }
     ],
     stockPorVariante: {
-      "Verde Militar|110": 2
+      "Verde Militar|100": 1
     }
+  },
+  {
+    id: 18,
+    nombre: "Conjunto de Algodon Negro",
+    categoria: "conjuntos",
+    precio: 13900,
+    descripcion: "Conjunto de algodón negro con detalles delicados y tiras ajustables en talle 95",
+    imagen: "imgfoto23",
+    talles: ["95"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Negro|95": 1
+    }
+  },
+  {
+    id: 19,
+    nombre: "Conjunto de Encaje Rosa con detalles Violetas Importado",
+    categoria: "conjuntos",
+    precio: 32900,
+    descripcion: "Conjunto de encaje rosa con detalles violetas en talle 90",
+    imagen: "imgfoto24",
+    talles: ["90"],
+    colores: [
+      { nombre: "Rosa", hex: "#e7739f" }
+    ],
+    stockPorVariante: {
+      "Rosa|90": 2
+    }
+  },
+  {
+    id: 20,
+    nombre: "Pijama de Tela Suave Rosa con detalles Negros",
+    categoria: "Pijamas",
+    precio: 11000,
+    descripcion: "Pijama de tela suave en color rosa con detalles negros en talle 95",
+    imagen: "imgfoto25",
+    talles: ["95"],
+    colores: [
+      { nombre: "Rosa", hex: "#e7739f" }
+    ],
+    stockPorVariante: {
+      "Rosa|95": 1
+    }
+  },
+  {
+    id: 21,
+    nombre: "Bombacha de algodon ",
+    categoria: "conjuntos",
+    precio: 2500,
+    descripcion: "Culotte de algodoncon detalles delicados en talle unico",
+    imagen: "imgfoto26",
+    talles: ["unico"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" },
+      { nombre: "Cleste", hex:" #7ad0e6"},
+      { nombre: "Blanco", hex: "#FFFFFF" },
+      { nombre: "Rojo", hex: "#ff0000" }
+    ],
+    stockPorVariante: {
+      "Negro|unico": 1,
+      "Cleste|unico": 1,
+      "Blanco|unico": 1,
+      "Rojo|unico": 1
+    }
+  },
+  {
+    id: 22,
+    nombre: "Conjunto de Encaje Transparente",
+    categoria: "conjuntos",
+    precio: 14500,
+    descripcion: "Conjunto de encaje transparente negro , rojo, y blanco en talle 90",
+    imagen: "imgfoto27",
+    talles: ["90"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" },
+      { nombre: "Rojo", hex: "#ff0000" },
+      { nombre: "Blanco", hex: "#FFFFFF" }
+    ],
+    stockPorVariante: {
+      "Negro|90": 1,
+      "Rojo|90": 1,
+      "Blanco|90": 1
+    }
+  },
+  {
+    id: 23,
+    nombre: "Pijama Blanco con Flores Rosa Largo",
+    categoria: "Pijamas",
+    precio: 18000,
+    descripcion: "Pijama blanco con flores rosa en talle 5",
+    imagen: "imgfoto28",
+    talles: ["5"],
+    colores: [
+      { nombre: "Blanco", hex: "#FFFFFF" }
+    ],
+    stockPorVariante: {
+      "Blanco|5": 1
+    }
+  },
+  {
+    id: 24,
+    nombre: "Conjunto de Encaje Sin Arco Negro",
+    categoria: "conjuntos",
+    precio: 14900,
+    descripcion: "Conjunto de encaje sin arco en color negro en talle 85",
+    imagen: "imgfoto29",
+    talles: ["85"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Negro|85": 1
+    }
+  },
+  {
+    id: 25,
+    nombre: "Conjunto de Red Tres Piezas Negro",
+    categoria: "conjuntos",
+    precio: 21400,
+    descripcion: "Conjunto de red tres piezas en color negro en talle 85",
+    imagen: "imgfoto30",
+    talles: ["85"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Negro|85": 1
+    }
+  },
+  {
+    id: 26,
+    nombre: "Pijama de Tres Piezas Transparente",
+    categoria: "Pijamas",
+    precio: 34900,
+    descripcion: "Pijama Transaparente en color negro talle 85 y 90",
+    imagen: "imgfoto32",
+    talles: ["85", "90"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Negro|85": 1,
+      "Negro|90": 1
+    }
+  },
+  {
+    id: 27,
+    nombre: "Conjunto de Encaje",
+    categoria: "conjuntos",
+    precio: 28000,
+    descripcion: "Conjunto de encaje en color rosa y rojo talle 95, y celeste en talle 90",
+    imagen: ["imgfoto33", "imgfoto51", "imgfoto59"],
+    talles: ["90", "95"],
+    colores: [
+      { nombre: "Rosa", hex: "#e7739f", imagen: "imgfoto33" },
+      { nombre: "Rojo", hex: "#ff0000", imagen: "imgfoto51" },
+      { nombre: "Celeste", hex: "#00ffff", imagen: "imgfoto59" }
+    ],
+    stockPorVariante: {
+      "Rosa|95": 1,
+      "Rojo|95": 1,
+      "Celeste|90": 1
+    }
+  },
+  {
+    id: 28,
+    nombre: "Conjunto de Algodon",
+    categoria: "conjuntos",
+    precio: 12000,
+    descripcion: "Conjunto de algodón en color blanco en talle 90, y negro en talle 95",
+    imagen: "imgfoto34",
+    talles: ["90", "95"],
+    colores: [
+      { nombre: "Blanco", hex: "#FFFFFF" },
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Blanco|90": 1,
+      "Negro|95": 1
+    }
+  },
+  {
+    id: 29,
+    nombre: "Conjunto de Tres piezas Negro",
+    categoria: "conjuntos",
+    precio: 24900,
+    descripcion: "Conjunto de tres piezas en color negro en talle 85",
+    imagen: "imgfoto35",
+    talles: ["85"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Negro|85": 1
+    }
+  },
+  {
+    id: 30,
+    nombre: "Pijama Largo Amarillo con detales Rosas",
+    categoria: "Pijamas",
+    precio: 18000,
+    descripcion: "Pijama largo en color amarillo con detalles en color rosa en talle 3, 4 y 6",
+    imagen: "imgfoto36",
+    talles: ["3", "4", "6"],
+    colores: [
+      { nombre: "Amarillo", hex: "#FFFF00" },
+    ],
+    stockPorVariante: {
+      "Amarillo|3": 1,
+      "Amarillo|4": 1,
+      "Amarillo|6": 1
+    }
+  },
+  {
+    id: 31,
+    nombre: "Conjunto de Algodon Cleste Cielo",
+    categoria: "conjuntos",
+    precio: 11500,
+    descripcion: "Conjunto de algodón en color celeste cielo en talle 95",
+    imagen: "imgfoto37",
+    talles: ["95"],
+    colores: [
+      { nombre: "Celeste Cielo", hex: "#ADD8E6" }
+    ],
+    stockPorVariante: {
+      "Celeste Cielo|95": 1
+    }
+  },
+  {
+    id: 32,
+    nombre: "Conjunto de Encaje Celeste Cielo",
+    categoria: "conjuntos",
+    precio: 28000,
+    descripcion: "Conjunto de algodón en color Celeste Cielo en talle 90",
+    imagen: "imgfoto38",
+    talles: ["90"],
+    colores: [
+      { nombre: "Celeste Cielo", hex: "#ADD8E6" },
+    ],
+    stockPorVariante: {
+      "Celeste Cielo|90": 1,
+    }
+  },
+  {
+    id: 33,
+    nombre: "Conjunto de Encaje Rojo bordado",
+    categoria: "conjuntos",
+    precio: 18000,
+    descripcion: "Conjunto de Encaje Rojo bordado en talle 95",
+    imagen: "imgfoto40",
+    talles: ["95"],
+    colores: [
+      { nombre: "Rojo", hex: "#ff0000" }
+    ],
+    stockPorVariante: {
+      "Rojo|95": 1
+    }
+  },
+  {
+    id: 34,
+    nombre: "Culotte de Encaje Negro",
+    categoria: "conjuntos",
+    precio: 18000,
+    descripcion: "Culotte de Encaje Negro en talle unico",
+    imagen: "imgfoto41",
+    talles: ["unico"],
+    colores: [
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Negro|unico": 1
+    }
+  },
+  {
+    id: 35,
+    nombre: "Conjunto sin arco color Rosa",
+    categoria: "conjuntos",
+    precio: 12900,
+    descripcion: "Conjunto sin arco en color rosa en talle 85",
+    imagen: "imgfoto42",
+    talles: ["85"],
+    colores: [
+      { nombre: "Rosa", hex: "#FFC0CB" }
+    ],
+    stockPorVariante: {
+      "Rosa|85": 1
+    }
+  },
+  {
+    id: 36,
+    nombre: "Conjunto Beige",
+    categoria: "conjuntos",
+    precio: 15600,
+    descripcion: "Conjunto beige en talle 90",
+    imagen: "imgfoto43",
+    talles: ["90"],
+    colores: [
+      { nombre: "Beige", hex: "#9e9e56" }
+    ],
+    stockPorVariante: {
+      "Beige|90": 1
+    }
+  },
+  {
+    id: 37,
+    nombre: "Conjunto de Encaje",
+    categoria: "conjuntos",
+    precio: 15600,
+    descripcion: "Conjunto con portaligas en color bordo en talle 90, y en negro en talle 100",
+    imagen: "imgfoto44",
+    talles: ["90", "100"],
+    colores: [
+      { nombre: "Bordó", hex: "#6e2330" },
+      { nombre: "Negro", hex: "#000000" }
+    ],
+    stockPorVariante: {
+      "Bordó|90": 1,
+      "Negro|100": 1
+    }
+  },
+  {
+    id: 38,
+    nombre: "Pijama Blanco con detalles Celestes",
+    categoria: "pijamas",
+    precio: 16000,
+    descripcion: "Pijama blanco con detalles celestes en talle 85 y talle 100",
+    imagen: "imgfoto48",
+    talles: ["85", "100"],
+    colores: [
+      { nombre: "Blanco", hex: "#FFFFFF" }
+    ],
+    stockPorVariante: {
+      "Blanco|85": 1,
+      "Blanco|100": 1
+    }
+  },
+  {
+    id: 39,
+    nombre: "Conjunto de Algodon Celeste",
+    categoria: "conjuntos",
+    precio: 16500,
+    descripcion: "Conjunto armado de algodon celeste en talle 85",
+    imagen: "imgfoto46",
+    talles: ["85"],
+    colores: [
+      { nombre: "Celeste", hex: "#7ad0e6" }
+    ],
+    stockPorVariante: {
+      "Cleste|85": 1
+    }
+  },
+  {
+    id: 40,
+    nombre: "Conjunto de Encaje Rojo",
+    categoria: "conjuntos",
+    precio: 18000,
+    descripcion: "Conjunto de Encaje con less regulable rojo en talle 95",
+    imagen: "imgfoto47",
+    talles: ["95"],
+    colores: [
+      { nombre: "Rojo" , hex: "#ff0000" }
+    ],
+    stockPorVariante: {
+      "Rojo|95": 1
+    }
+  },
+  {
+    id: 41,
+    nombre: "Pijama largo blanco con detalles azules",
+    categoria: "pijamas",
+    precio:18000,
+    descripcion: "Pijama de tela suave largo blanco en talle 3, 5, y 6",
+    imagen: "imgfoto50",
+    talles: ["3", "5", "6"],
+    colores: [
+      {nombre: "Blanco" , hex: "#FFFfFF"}
+    ],
+    stockPorVariante: {
+      "Blanco|3":1,
+      "Blanco|5":1,
+      "Blanco|6":1
+    }
+  },
+  {
+  id: 42,
+  nombre: "Pijama corto amarillo claro estampado con puntilla y moños",
+  categoria: "pijamas",
+  precio: 16000,
+  descripcion: "Pijama corto amarillo claro con estampado de florcitas, detalles de puntilla y moñitos negros, en talle 95 y 100",
+  imagen: "imgfoto49",
+  talles: ["95", "100"],
+  colores: [
+    { nombre: "Amarillo claro", hex: "#f0c96f" }
+  ],
+  stockPorVariante: {
+    "Amarillo claro|95": 1,
+    "Amarillo claro|100": 1
   }
+  },
+  {
+  id: 43,
+  nombre: "Conjunto de encaje,con aro y colaless",
+  categoria: "conjuntos",
+  precio: 28000,
+  descripcion: "Conjunto Sigry blanco de puntilla y tul con corpiño con aro y bombacha colaless, en talle 95",
+  imagen: "imgfoto52",
+  talles: ["95"],
+  colores: [
+    { nombre: "Blanco", hex: "#ffffff" }
+  ],
+  stockPorVariante: {
+    "Blanco|95": 1
+  }
+  },
+    {
+  id: 44,
+  nombre: "Conjunto tasa soft de encaje y microfibra",
+  categoria: "conjuntos",
+  precio: 16500,
+  descripcion: "Conjunto verde militar de corpiño taza soft con encaje y bombacha colaless de microfibra con puntilla, en talle 100",
+  imagen: "imgfoto53",
+  talles: ["100"],
+  colores: [
+    { nombre: "Verde militar", hex: "#2f3b2c" }
+  ],
+  stockPorVariante: {
+    "Verde militar|100": 1
+  }
+  },
+    {
+  id: 45,
+  nombre: "Pijama corto blanco estampado con puntilla y moños rojos",
+  categoria: "pijamas",
+  precio: 16000,
+  descripcion: "Conjunto de pijama corto blanco con estampado de florcitas rojas, detalles de puntilla y moñitos rojos, en talle 90 y 95",
+  imagen: "imgfoto54",
+  talles: ["90", "95"],
+  colores: [
+    { nombre: "Blanco con detalles rojos", hex: "#ffffff" }
+  ],
+  stockPorVariante: {
+    "Blanco con detalles rojos|90": 1,
+    "Blanco con detalles rojos|95": 1
+  }
+  },
+    {
+  id: 46,
+  nombre: "Conjunto animal print con detalles de puntilla negra",
+  categoria: "conjuntos",
+  precio: 14900,
+  descripcion: "Conjunto animal print con corpiño con aro, detalles de encaje negro y bombacha colaless regulable, en talle 85",
+  imagen: "imgfoto55",
+  talles: ["85"],
+  colores: [
+    { nombre: "Animal print", hex: "#9c7a54" }
+  ],
+  stockPorVariante: {
+    "Animal print|85": 1
+  }
+  },
+    {
+  id: 47,
+  nombre: "Conjunto de tul plumeti con aro y colaless regulable",
+  categoria: "conjuntos",
+  precio: 22500,
+  descripcion: "Conjunto verde salvia de tul plumeti con corpiño con aro, detalles de puntilla y bombacha colaless regulable, en talle 90",
+  imagen: "imgfoto56",
+  talles: ["90"],
+  colores: [
+    { nombre: "Verde salvia", hex: "#5a7863" }
+  ],
+  stockPorVariante: {
+    "Verde salvia|90": 1
+  }
+  },
+    {
+  id: 48,
+  nombre: "Conjunto de encaje de 3 piezas con portaligas",
+  categoria: "conjuntos",
+  precio: 33900,
+  descripcion: "Conjunto blanco de 3 piezas en encaje floral con corpiño triángulo sin aro, portaligas regulable con tul y bombacha colaless de tiras, en talle 85",
+  imagen: "imgfoto57",
+  talles: ["85"],
+  colores: [
+    { nombre: "Blanco", hex: "#ffffff" }
+  ],
+  stockPorVariante: {
+    "Blanco|85": 1
+  }
+  },
+    {
+  id: 49,
+  nombre: "Bikini triángulo a lunares",
+  categoria: "bikinis",
+  precio: 23000,
+  descripcion: "Bikini blanca estampada con lunares negros, corpiño triángulo para atar al cuello y bombacha vedetina/colaless cavada, en talle 1",
+  imagen: "imgfoto58",
+  talles: ["1"],
+  colores: [
+    { nombre: "Blanco con lunares", hex: "#ffffff" }
+  ],
+  stockPorVariante: {
+    "Blanco con lunares|1": 1
+  }
+  },
+  {
+    id: 50,
+     nombre: "Conjunto de Encaje",
+  categoria: "Conjuntos",
+  precio: 18900,
+  descripcion: "Conjunto de Encaje verde militar en talle 90",
+  imagen: "imgfoto61",
+  talles: ["90"],
+  colores: [
+    { nombre: "Verde Militar", hex: "#3b7e26" }
+  ],
+  stockPorVariante: {
+    "Conjunto Verde de Encaje|90": 1
+  }
+  }
+
 ];
 
 let PRODUCTOS = [...PRODUCTOS_RESPALDO];
