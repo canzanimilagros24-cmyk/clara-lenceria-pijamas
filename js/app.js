@@ -565,11 +565,66 @@ function abrirModalProducto(producto, colorInicial, talleInicial) {
   if (!modal) return;
 
   const modalImg = document.getElementById("modal-img");
-  modalImg.onerror = () => {
-    modalImg.onerror = null;
-    modalImg.src = IMAGEN_PLACEHOLDER;
-  };
-  modalImg.src = resolverRutaImagen(producto.imagen);
+  const thumbsContainer = document.getElementById("modal-galeria-thumbs");
+
+  const listaFotosRaw = [];
+  if (Array.isArray(producto.imagen)) {
+    listaFotosRaw.push(...producto.imagen);
+  } else if (producto.imagen) {
+    listaFotosRaw.push(producto.imagen);
+  }
+  (producto.colores || []).forEach((c) => {
+    if (c.imagen) listaFotosRaw.push(c.imagen);
+  });
+  const fotosUnicas = [...new Set(listaFotosRaw.filter(Boolean))];
+
+  function setearFotoModal(codigoOrRuta) {
+    if (!modalImg) return;
+    modalImg.onerror = () => {
+      modalImg.onerror = null;
+      modalImg.src = IMAGEN_PLACEHOLDER;
+    };
+    modalImg.src = resolverRutaImagen(codigoOrRuta);
+
+    if (thumbsContainer) {
+      thumbsContainer.querySelectorAll(".modal-thumb-btn").forEach((btn) => {
+        btn.classList.toggle("activa", btn.dataset.foto === codigoOrRuta);
+      });
+    }
+  }
+
+  if (thumbsContainer) {
+    thumbsContainer.innerHTML = "";
+    if (fotosUnicas.length > 1) {
+      thumbsContainer.style.display = "flex";
+      fotosUnicas.forEach((foto) => {
+        const btnThumb = document.createElement("button");
+        btnThumb.type = "button";
+        btnThumb.className = "modal-thumb-btn";
+        btnThumb.dataset.foto = foto;
+        btnThumb.setAttribute("aria-label", "Ver foto del producto");
+
+        const thumbImg = document.createElement("img");
+        thumbImg.src = resolverRutaImagen(foto);
+        thumbImg.alt = producto.nombre;
+        thumbImg.onerror = () => {
+          thumbImg.onerror = null;
+          thumbImg.src = IMAGEN_PLACEHOLDER;
+        };
+
+        btnThumb.appendChild(thumbImg);
+        btnThumb.addEventListener("click", () => setearFotoModal(foto));
+        thumbsContainer.appendChild(btnThumb);
+      });
+    } else {
+      thumbsContainer.style.display = "none";
+    }
+  }
+
+  const colorObjInicial = (producto.colores || []).find((c) => c.nombre === colorModalSeleccionado);
+  const fotoInicial =
+    (colorObjInicial && colorObjInicial.imagen) || fotosUnicas[0] || producto.imagen;
+  setearFotoModal(fotoInicial);
 
   document.getElementById("modal-categoria").textContent = producto.categoria;
   document.getElementById("modal-titulo").textContent = producto.nombre;
@@ -628,7 +683,7 @@ function abrirModalProducto(producto, colorInicial, talleInicial) {
       colorModalSeleccionado = color.nombre;
       document.getElementById("modal-color-nombre").textContent = colorModalSeleccionado;
       if (color.imagen) {
-        modalImg.src = resolverRutaImagen(color.imagen);
+        setearFotoModal(color.imagen);
       }
       actualizarStockModal();
     });
