@@ -32,11 +32,16 @@ const IMAGEN_PLACEHOLDER =
   `);
 
 function resolverRutaImagen(imagen) {
-  if (!imagen) return IMAGEN_PLACEHOLDER;
-  if (imagen.startsWith("img/") || imagen.startsWith("http") || imagen.startsWith("data:")) {
-    return imagen;
+  const imgPrincipal = Array.isArray(imagen) ? imagen[0] : imagen;
+  if (!imgPrincipal) return IMAGEN_PLACEHOLDER;
+  if (
+    imgPrincipal.startsWith("img/") ||
+    imgPrincipal.startsWith("http") ||
+    imgPrincipal.startsWith("data:")
+  ) {
+    return imgPrincipal;
   }
-  return `img/${imagen}.jpeg`;
+  return `img/${imgPrincipal}.jpeg`;
 }
 
 function obtenerStockVariante(producto, color, talle) {
@@ -46,9 +51,11 @@ function obtenerStockVariante(producto, color, talle) {
   if (Object.prototype.hasOwnProperty.call(mapa, claveExacta)) {
     return Math.max(0, Number(mapa[claveExacta]) || 0);
   }
-  const valores = Object.values(mapa);
-  if (valores.length > 0) {
-    return valores.reduce((acc, n) => acc + (Number(n) || 0), 0);
+  const claveLower = Object.keys(mapa).find(
+    (k) => k.toLowerCase() === claveExacta.toLowerCase()
+  );
+  if (claveLower) {
+    return Math.max(0, Number(mapa[claveLower]) || 0);
   }
   return 0;
 }
@@ -76,30 +83,38 @@ function guardarEstado() {
 }
 
 function aplicarResenasRemotas() {
-  if (typeof RESENAS_REMOTAS === "undefined" || !Array.isArray(RESENAS_REMOTAS) || RESENAS_REMOTAS.length === 0) return;
+  if (
+    typeof RESENAS_REMOTAS === "undefined" ||
+    !Array.isArray(RESENAS_REMOTAS) ||
+    RESENAS_REMOTAS.length === 0
+  ) {
+    return;
+  }
 
   const generalesDesdeSheet = [];
   const porProductoDesdeSheet = {};
 
-  RESENAS_REMOTAS.slice().reverse().forEach((r) => {
-    const item = {
-      autor: String(r.autor || "Clienta"),
-      estrellas: Number(r.estrellas) || 5,
-      comentario: String(r.comentario || "")
-    };
-    if (!item.comentario) return;
+  RESENAS_REMOTAS.slice()
+    .reverse()
+    .forEach((r) => {
+      const item = {
+        autor: String(r.autor || "Clienta"),
+        estrellas: Number(r.estrellas) || 5,
+        comentario: String(r.comentario || "")
+      };
+      if (!item.comentario) return;
 
-    if (r.tipo === "producto" && r.productoId) {
-      const id = Number(r.productoId);
-      if (!porProductoDesdeSheet[id]) porProductoDesdeSheet[id] = [];
-      porProductoDesdeSheet[id].push(item);
-    } else {
-      generalesDesdeSheet.push({
-        ...item,
-        productoNombre: r.productoNombre || "Opinión sobre la tienda"
-      });
-    }
-  });
+      if (r.tipo === "producto" && r.productoId) {
+        const id = Number(r.productoId);
+        if (!porProductoDesdeSheet[id]) porProductoDesdeSheet[id] = [];
+        porProductoDesdeSheet[id].push(item);
+      } else {
+        generalesDesdeSheet.push({
+          ...item,
+          productoNombre: r.productoNombre || "Opinión sobre la tienda"
+        });
+      }
+    });
 
   resenasGenerales = generalesDesdeSheet;
   resenasPorProducto = porProductoDesdeSheet;
@@ -158,22 +173,24 @@ function obtenerProductosFiltrados() {
   const busqueda = textoBusqueda.trim().toLowerCase();
 
   const filtrados = PRODUCTOS.filter((prod) => {
+    const catProd = String(prod.categoria || "").toLowerCase();
     const coincideCategoria =
       categoriaActual === "todos" ||
       (categoriaActual === "favoritos"
         ? favoritos.includes(prod.id)
-        : prod.categoria === categoriaActual);
+        : catProd === categoriaActual);
 
     const coincideTalle =
-      talleActual === "todos" || (prod.talles || []).includes(talleActual);
+      talleActual === "todos" ||
+      (prod.talles || []).some((t) => String(t).toLowerCase() === talleActual.toLowerCase());
 
     const coincideTexto =
       !busqueda ||
-      prod.nombre.toLowerCase().includes(busqueda) ||
-      prod.descripcion.toLowerCase().includes(busqueda) ||
-      prod.categoria.toLowerCase().includes(busqueda) ||
-      (prod.talles || []).some((t) => t.toLowerCase().includes(busqueda)) ||
-      (prod.colores || []).some((c) => c.nombre.toLowerCase().includes(busqueda));
+      String(prod.nombre || "").toLowerCase().includes(busqueda) ||
+      String(prod.descripcion || "").toLowerCase().includes(busqueda) ||
+      catProd.includes(busqueda) ||
+      (prod.talles || []).some((t) => String(t).toLowerCase().includes(busqueda)) ||
+      (prod.colores || []).some((c) => String(c.nombre || "").toLowerCase().includes(busqueda));
 
     return coincideCategoria && coincideTalle && coincideTexto;
   });
@@ -359,7 +376,11 @@ function agregarAlCarrito(producto, talle, color) {
 
   const cantidadEnCarrito = existente ? existente.cantidad : 0;
   if (cantidadEnCarrito + 1 > stockDisponible) {
-    alert(`Solo quedan ${stockDisponible} ${stockDisponible === 1 ? "unidad disponible" : "unidades disponibles"} de este modelo en ese color y talle.`);
+    alert(
+      `Solo quedan ${stockDisponible} ${
+        stockDisponible === 1 ? "unidad disponible" : "unidades disponibles"
+      } de este modelo en ese color y talle.`
+    );
     return;
   }
 
@@ -387,7 +408,9 @@ function cambiarCantidad(index, delta) {
 
   if (delta > 0) {
     const prod = PRODUCTOS.find((p) => p.id === item.id);
-    const stockMax = prod ? obtenerStockVariante(prod, item.color, item.talle) : item.cantidad + delta;
+    const stockMax = prod
+      ? obtenerStockVariante(prod, item.color, item.talle)
+      : item.cantidad + delta;
     if (item.cantidad + delta > stockMax) {
       alert(`No hay más unidades disponibles (${stockMax} en stock).`);
       return;
@@ -604,6 +627,9 @@ function abrirModalProducto(producto, colorInicial, talleInicial) {
       btn.classList.add("seleccionado");
       colorModalSeleccionado = color.nombre;
       document.getElementById("modal-color-nombre").textContent = colorModalSeleccionado;
+      if (color.imagen) {
+        modalImg.src = resolverRutaImagen(color.imagen);
+      }
       actualizarStockModal();
     });
     coloresContainer.appendChild(btn);
@@ -670,7 +696,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         b.classList.remove("activo")
       );
       btn.classList.add("activo");
-      categoriaActual = btn.dataset.categoria || "todos";
+      categoriaActual = (btn.dataset.categoria || "todos").toLowerCase();
       renderizarProductos();
     });
   });
