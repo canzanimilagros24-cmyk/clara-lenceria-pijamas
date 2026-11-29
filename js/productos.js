@@ -6,7 +6,7 @@ const PRODUCTOS_RESPALDO = [
     id: 1,
     nombre: "Bikini Triángulo Negro",
     categoria: "bikinis",
-    precio: 27000,
+    precio: 20000,
     descripcion: "Bikini triángulo con tiras regulables y bombacha con lazos laterales en talle 90.",
     imagen: "imgfoto6",
     talles: ["90"],
@@ -14,14 +14,14 @@ const PRODUCTOS_RESPALDO = [
       { nombre: "Negro", hex: "#1f1f1f", imagen: "imgfoto6" }
     ],
     stockPorVariante: {
-      "Negro|90": 5
+      "Negro|90": 1
     }
   },
   {
     id: 2,
     nombre: "Bikini Triángulo Bordó",
     categoria: "bikinis",
-    precio: 27000,
+    precio: 20000,
     descripcion: "Bikini en tono bordó con detalle metálico al frente y tiras regulables en talle 90.",
     imagen: "imgfoto7",
     talles: ["90"],
@@ -29,14 +29,14 @@ const PRODUCTOS_RESPALDO = [
       { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto7" }
     ],
     stockPorVariante: {
-      "Bordó|90": 5
+      "Bordó|90": 1
     }
   },
   {
     id: 3,
     nombre: "Bikini Triángulo Verde",
     categoria: "bikinis",
-    precio: 27000,
+    precio: 20000,
     descripcion: "Bikini verde esmeralda de calce regulable con tiras en cuello y cadera en talle 90.",
     imagen: "imgfoto8",
     talles: ["90"],
@@ -44,28 +44,25 @@ const PRODUCTOS_RESPALDO = [
       { nombre: "Verde", hex: "#1b6b52", imagen: "imgfoto8" }
     ],
     stockPorVariante: {
-      "Verde|90": 5
+      "Verde|90": 1
     }
   },
-
-  // ================= CONJUNTOS =================
   {
     id: 4,
-    nombre: "Conjunto con Pollera",
-    categoria: "conjuntos",
-    precio: 22900,
-    descripcion: "Corpiño triángulo de encaje, colaless y faldita liviana traslúcida en talle 90.",
-    imagen: ["imgfoto9", "imgfoto69"],
-    talles: ["90"],
+     nombre: "Bikini triángulo a lunares",
+    categoria: "bikinis",
+    precio: 23000,
+    descripcion: "Bikini blanca estampada con lunares negros, corpiño triángulo para atar al cuello y bombacha vedetina/colaless cavada, en talle 1",
+    imagen: "imgfoto58",
+    talles: ["1"],
     colores: [
-      { nombre: "Negro", hex: "#222222", imagen: "imgfoto9" },
-      { nombre: "Rojo", hex: "#c82838", imagen: "imgfoto69" }
+      { nombre: "Blanco con lunares", hex: "#ffffff", imagen: "imgfoto58" }
     ],
     stockPorVariante: {
-      "Negro|90": 5,
-      "Rojo|90": 5
+      "Blanco con lunares|1": 1
     }
   },
+  // ================= CONJUNTOS =================
   {
     id: 5,
     nombre: "Conjunto de Encaje",
@@ -743,17 +740,20 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 49,
-    nombre: "Bikini triángulo a lunares",
-    categoria: "bikinis",
-    precio: 23000,
-    descripcion: "Bikini blanca estampada con lunares negros, corpiño triángulo para atar al cuello y bombacha vedetina/colaless cavada, en talle 1",
-    imagen: "imgfoto58",
-    talles: ["1"],
+    nombre: "Conjunto con Pollera",
+    categoria: "conjuntos",
+    precio: 22900,
+    descripcion: "Corpiño triángulo de encaje, colaless y faldita liviana traslúsida en talle 90",
+    imagen: ["imgfoto9","imgfoto69"],
+    talles: ["90"],
     colores: [
-      { nombre: "Blanco con lunares", hex: "#ffffff", imagen: "imgfoto58" }
+      { nombre: "Negro", hex: "#050505", imagen: "imgfoto9" },
+      { nombre: "Rojo", hex : "#fa0d0d", imagen: "imgfoto69"}
     ],
     stockPorVariante: {
-      "Blanco con lunares|1": 1
+      "Negro|90": 1,
+      "Rojo|90": 1
+
     }
   },
   {
