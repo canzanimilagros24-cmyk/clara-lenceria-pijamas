@@ -69,11 +69,11 @@ const PRODUCTOS_RESPALDO = [
     categoria: "conjuntos",
     precio: 33500,
     descripcion: "Conjunto con portaligas en color bordo en talle 90, y en negro en talle 100",
-    imagen: ["imgfoto10", "imgfoto44"],
+    imagen: ["imgfoto44", "imgfoto9"],
     talles: ["90", "100"],
     colores: [
-      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto10" },
-      { nombre: "Negro", hex: "#1e1e1e", imagen: "imgfoto44" }
+      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto44" },
+      { nombre: "Negro", hex: "#1e1e1e", imagen: "imgfoto9" }
     ],
     stockPorVariante: {
       "Bordó|90": 1,
@@ -744,16 +744,17 @@ const PRODUCTOS_RESPALDO = [
     categoria: "conjuntos",
     precio: 22900,
     descripcion: "Corpiño triángulo de encaje, colaless y faldita liviana traslúsida en talle 90",
-    imagen: ["imgfoto9","imgfoto69"],
+    imagen: ["imgfoto10","imgfoto60"],
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#050505", imagen: "imgfoto9" },
-      { nombre: "Rojo", hex : "#fa0d0d", imagen: "imgfoto69"}
+      { nombre: "Negro", hex: "#050505"},
+      { nombre: "Rojo", hex : "#fa0d0d", imagen: "imgfoto60"},
+      { nombre: "Blanco", hex: "#ffffff", imagen: "imgfoto10"}
     ],
     stockPorVariante: {
       "Negro|90": 1,
-      "Rojo|90": 1
-
+      "Rojo|90": 1,
+      "Blanco|90": 1
     }
   },
 ];
