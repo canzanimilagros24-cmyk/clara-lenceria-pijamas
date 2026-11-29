@@ -11,7 +11,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto6",
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#1f1f1f" }
+      { nombre: "Negro", hex: "#1f1f1f", imagen: "imgfoto6" }
     ],
     stockPorVariante: {
       "Negro|90": 5
@@ -26,7 +26,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto7",
     talles: ["90"],
     colores: [
-      { nombre: "Bordó", hex: "#6e2330" }
+      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto7" }
     ],
     stockPorVariante: {
       "Bordó|90": 5
@@ -41,7 +41,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto8",
     talles: ["90"],
     colores: [
-      { nombre: "Verde", hex: "#1b6b52" }
+      { nombre: "Verde", hex: "#1b6b52", imagen: "imgfoto8" }
     ],
     stockPorVariante: {
       "Verde|90": 5
@@ -58,8 +58,8 @@ const PRODUCTOS_RESPALDO = [
     imagen: ["imgfoto9", "imgfoto69"],
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#222222" },
-      { nombre: "Rojo", hex: "#c82838" }
+      { nombre: "Negro", hex: "#222222", imagen: "imgfoto9" },
+      { nombre: "Rojo", hex: "#c82838", imagen: "imgfoto69" }
     ],
     stockPorVariante: {
       "Negro|90": 5,
@@ -75,8 +75,8 @@ const PRODUCTOS_RESPALDO = [
     imagen: ["imgfoto10", "imgfoto44"],
     talles: ["90", "100"],
     colores: [
-      { nombre: "Bordó", hex: "#6e2330" },
-      { nombre: "Negro", hex: "#1e1e1e" }
+      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto10" },
+      { nombre: "Negro", hex: "#1e1e1e", imagen: "imgfoto44" }
     ],
     stockPorVariante: {
       "Bordó|90": 1,
@@ -92,7 +92,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto11",
     talles: ["85"],
     colores: [
-      { nombre: "Blanco", hex: "#f7f7f7" }
+      { nombre: "Blanco", hex: "#f7f7f7", imagen: "imgfoto11" }
     ],
     stockPorVariante: {
       "Blanco|85": 5
@@ -107,7 +107,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto12",
     talles: ["95"],
     colores: [
-      { nombre: "Fucsia", hex: "#e04581" }
+      { nombre: "Fucsia", hex: "#e04581", imagen: "imgfoto12" }
     ],
     stockPorVariante: {
       "Fucsia|95": 1
@@ -122,7 +122,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto13",
     talles: ["90"],
     colores: [
-      { nombre: "Verde", hex: "#548c6e" }
+      { nombre: "Verde", hex: "#548c6e", imagen: "imgfoto13" }
     ],
     stockPorVariante: {
       "Verde|90": 5
@@ -137,7 +137,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto14",
     talles: ["95"],
     colores: [
-      { nombre: "Blanco", hex: "#f7f7f7" }
+      { nombre: "Blanco", hex: "#f7f7f7", imagen: "imgfoto14" }
     ],
     stockPorVariante: {
       "Blanco|95": 1
@@ -152,7 +152,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto15",
     talles: ["100"],
     colores: [
-      { nombre: "Rojo", hex: "#c82838" }
+      { nombre: "Rojo", hex: "#c82838", imagen: "imgfoto15" }
     ],
     stockPorVariante: {
       "Rojo|100": 2
@@ -167,7 +167,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto16",
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto16" }
     ],
     stockPorVariante: {
       "Negro|90": 1
@@ -182,7 +182,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto17",
     talles: ["95"],
     colores: [
-      { nombre: "Blanco", hex: "#f7f7f7" }
+      { nombre: "Blanco", hex: "#f7f7f7", imagen: "imgfoto17" }
     ],
     stockPorVariante: {
       "Blanco|95": 1
@@ -197,7 +197,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto18",
     talles: ["95"],
     colores: [
-      { nombre: "Rosa", hex: "#df80a4" }
+      { nombre: "Rosa", hex: "#df80a4", imagen: "imgfoto18" }
     ],
     stockPorVariante: {
       "Rosa|95": 1
@@ -212,7 +212,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto19",
     talles: ["95"],
     colores: [
-      { nombre: "Amarillo Claro", hex: "#ffdb63" }
+      { nombre: "Amarillo Claro", hex: "#ffdb63", imagen: "imgfoto19" }
     ],
     stockPorVariante: {
       "Amarillo Claro|95": 1
@@ -227,8 +227,8 @@ const PRODUCTOS_RESPALDO = [
     imagen: ["imgfoto20", "imgfoto21"],
     talles: ["105"],
     colores: [
-      { nombre: "Azul Marino", hex: "#003366" },
-      { nombre: "Verde Militar", hex: "#419241" }
+      { nombre: "Azul Marino", hex: "#003366", imagen: "imgfoto20" },
+      { nombre: "Verde Militar", hex: "#419241", imagen: "imgfoto21" }
     ],
     stockPorVariante: {
       "Azul Marino|105": 1,
@@ -244,7 +244,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto22",
     talles: ["100"],
     colores: [
-      { nombre: "Verde Militar", hex: "#419241" }
+      { nombre: "Verde Militar", hex: "#419241", imagen: "imgfoto22" }
     ],
     stockPorVariante: {
       "Verde Militar|100": 1
@@ -259,7 +259,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto23",
     talles: ["95"],
     colores: [
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto23" }
     ],
     stockPorVariante: {
       "Negro|95": 1
@@ -274,7 +274,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto24",
     talles: ["90"],
     colores: [
-      { nombre: "Rosa", hex: "#e7739f" }
+      { nombre: "Rosa", hex: "#e7739f", imagen: "imgfoto24" }
     ],
     stockPorVariante: {
       "Rosa|90": 2
@@ -289,7 +289,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto25",
     talles: ["95"],
     colores: [
-      { nombre: "Rosa", hex: "#e7739f" }
+      { nombre: "Rosa", hex: "#e7739f", imagen: "imgfoto25" }
     ],
     stockPorVariante: {
       "Rosa|95": 1
@@ -304,10 +304,10 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto26",
     talles: ["unico"],
     colores: [
-      { nombre: "Negro", hex: "#000000" },
-      { nombre: "Celeste", hex: "#7ad0e6" },
-      { nombre: "Blanco", hex: "#FFFFFF" },
-      { nombre: "Rojo", hex: "#ff0000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto26" },
+      { nombre: "Celeste", hex: "#7ad0e6", imagen: "imgfoto26" },
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto26" },
+      { nombre: "Rojo", hex: "#ff0000", imagen: "imgfoto26" }
     ],
     stockPorVariante: {
       "Negro|unico": 1,
@@ -325,9 +325,9 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto27",
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#000000" },
-      { nombre: "Rojo", hex: "#ff0000" },
-      { nombre: "Blanco", hex: "#FFFFFF" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto27" },
+      { nombre: "Rojo", hex: "#ff0000", imagen: "imgfoto27" },
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto27" }
     ],
     stockPorVariante: {
       "Negro|90": 1,
@@ -344,7 +344,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto28",
     talles: ["5"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF" }
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto28" }
     ],
     stockPorVariante: {
       "Blanco|5": 1
@@ -359,7 +359,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto29",
     talles: ["85"],
     colores: [
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto29" }
     ],
     stockPorVariante: {
       "Negro|85": 1
@@ -374,7 +374,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto30",
     talles: ["85"],
     colores: [
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto30" }
     ],
     stockPorVariante: {
       "Negro|85": 1
@@ -389,7 +389,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto32",
     talles: ["85", "90"],
     colores: [
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto32" }
     ],
     stockPorVariante: {
       "Negro|85": 1,
@@ -424,8 +424,8 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto34",
     talles: ["90", "95"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF" },
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto34" },
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto34" }
     ],
     stockPorVariante: {
       "Blanco|90": 1,
@@ -441,7 +441,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto35",
     talles: ["85"],
     colores: [
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto35" }
     ],
     stockPorVariante: {
       "Negro|85": 1
@@ -456,7 +456,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto36",
     talles: ["3", "4", "6"],
     colores: [
-      { nombre: "Amarillo", hex: "#FFFF00" }
+      { nombre: "Amarillo", hex: "#FFFF00", imagen: "imgfoto36" }
     ],
     stockPorVariante: {
       "Amarillo|3": 1,
@@ -473,7 +473,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto37",
     talles: ["95"],
     colores: [
-      { nombre: "Celeste Cielo", hex: "#ADD8E6" }
+      { nombre: "Celeste Cielo", hex: "#ADD8E6", imagen: "imgfoto37" }
     ],
     stockPorVariante: {
       "Celeste Cielo|95": 1
@@ -488,7 +488,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto38",
     talles: ["90"],
     colores: [
-      { nombre: "Celeste Cielo", hex: "#ADD8E6" }
+      { nombre: "Celeste Cielo", hex: "#ADD8E6", imagen: "imgfoto38" }
     ],
     stockPorVariante: {
       "Celeste Cielo|90": 1
@@ -503,7 +503,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto40",
     talles: ["95"],
     colores: [
-      { nombre: "Rojo", hex: "#ff0000" }
+      { nombre: "Rojo", hex: "#ff0000", imagen: "imgfoto40" }
     ],
     stockPorVariante: {
       "Rojo|95": 1
@@ -518,7 +518,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto41",
     talles: ["unico"],
     colores: [
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto41" }
     ],
     stockPorVariante: {
       "Negro|unico": 1
@@ -533,7 +533,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto42",
     talles: ["85"],
     colores: [
-      { nombre: "Rosa", hex: "#FFC0CB" }
+      { nombre: "Rosa", hex: "#FFC0CB", imagen: "imgfoto42" }
     ],
     stockPorVariante: {
       "Rosa|85": 1
@@ -548,7 +548,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto43",
     talles: ["90"],
     colores: [
-      { nombre: "Beige", hex: "#9e9e56" }
+      { nombre: "Beige", hex: "#9e9e56", imagen: "imgfoto43" }
     ],
     stockPorVariante: {
       "Beige|90": 1
@@ -563,8 +563,8 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto44",
     talles: ["90", "100"],
     colores: [
-      { nombre: "Bordó", hex: "#6e2330" },
-      { nombre: "Negro", hex: "#000000" }
+      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto44" },
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto44" }
     ],
     stockPorVariante: {
       "Bordó|90": 1,
@@ -580,7 +580,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto48",
     talles: ["85", "100"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF" }
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto48" }
     ],
     stockPorVariante: {
       "Blanco|85": 1,
@@ -596,7 +596,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto46",
     talles: ["85"],
     colores: [
-      { nombre: "Celeste", hex: "#7ad0e6" }
+      { nombre: "Celeste", hex: "#7ad0e6", imagen: "imgfoto46" }
     ],
     stockPorVariante: {
       "Celeste|85": 1
@@ -611,7 +611,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto47",
     talles: ["95"],
     colores: [
-      { nombre: "Rojo", hex: "#ff0000" }
+      { nombre: "Rojo", hex: "#ff0000", imagen: "imgfoto47" }
     ],
     stockPorVariante: {
       "Rojo|95": 1
@@ -626,7 +626,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto50",
     talles: ["3", "5", "6"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF" }
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto50" }
     ],
     stockPorVariante: {
       "Blanco|3": 1,
@@ -643,7 +643,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto49",
     talles: ["95", "100"],
     colores: [
-      { nombre: "Amarillo claro", hex: "#f0c96f" }
+      { nombre: "Amarillo claro", hex: "#f0c96f", imagen: "imgfoto49" }
     ],
     stockPorVariante: {
       "Amarillo claro|95": 1,
@@ -659,7 +659,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto52",
     talles: ["95"],
     colores: [
-      { nombre: "Blanco", hex: "#ffffff" }
+      { nombre: "Blanco", hex: "#ffffff", imagen: "imgfoto52" }
     ],
     stockPorVariante: {
       "Blanco|95": 1
@@ -674,7 +674,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto53",
     talles: ["100"],
     colores: [
-      { nombre: "Verde militar", hex: "#2f3b2c" }
+      { nombre: "Verde militar", hex: "#2f3b2c", imagen: "imgfoto53" }
     ],
     stockPorVariante: {
       "Verde militar|100": 1
@@ -689,7 +689,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto54",
     talles: ["90", "95"],
     colores: [
-      { nombre: "Blanco con detalles rojos", hex: "#ffffff" }
+      { nombre: "Blanco con detalles rojos", hex: "#ffffff", imagen: "imgfoto54" }
     ],
     stockPorVariante: {
       "Blanco con detalles rojos|90": 1,
@@ -705,7 +705,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto55",
     talles: ["85"],
     colores: [
-      { nombre: "Animal print", hex: "#9c7a54" }
+      { nombre: "Animal print", hex: "#9c7a54", imagen: "imgfoto55" }
     ],
     stockPorVariante: {
       "Animal print|85": 1
@@ -720,7 +720,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto56",
     talles: ["90"],
     colores: [
-      { nombre: "Verde salvia", hex: "#5a7863" }
+      { nombre: "Verde salvia", hex: "#5a7863", imagen: "imgfoto56" }
     ],
     stockPorVariante: {
       "Verde salvia|90": 1
@@ -735,7 +735,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto57",
     talles: ["85"],
     colores: [
-      { nombre: "Blanco", hex: "#ffffff" }
+      { nombre: "Blanco", hex: "#ffffff", imagen: "imgfoto57" }
     ],
     stockPorVariante: {
       "Blanco|85": 1
@@ -750,7 +750,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto58",
     talles: ["1"],
     colores: [
-      { nombre: "Blanco con lunares", hex: "#ffffff" }
+      { nombre: "Blanco con lunares", hex: "#ffffff", imagen: "imgfoto58" }
     ],
     stockPorVariante: {
       "Blanco con lunares|1": 1
@@ -765,7 +765,7 @@ const PRODUCTOS_RESPALDO = [
     imagen: "imgfoto61",
     talles: ["90"],
     colores: [
-      { nombre: "Verde Militar", hex: "#3b7e26" }
+      { nombre: "Verde Militar", hex: "#3b7e26", imagen: "imgfoto61" }
     ],
     stockPorVariante: {
       "Verde Militar|90": 1
@@ -775,6 +775,14 @@ const PRODUCTOS_RESPALDO = [
 
 let PRODUCTOS = [...PRODUCTOS_RESPALDO];
 let RESENAS_REMOTAS = [];
+
+function normalizarCategoria(valor) {
+  return String(valor || "conjuntos")
+    .trim()
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
 
 function agruparFilasDeSheet(filas) {
   if (!Array.isArray(filas) || filas.length === 0) {
@@ -788,7 +796,7 @@ function agruparFilasDeSheet(filas) {
     const nombre = String(fila.nombre || "").trim();
     if (!id || !nombre) return;
 
-    const categoria = String(fila.categoria || "conjuntos").trim().toLowerCase();
+    const categoria = normalizarCategoria(fila.categoria);
     const precio = Number(fila.precio) || 0;
     const colorNombre = String(fila.color || "Único").trim();
     const colorHex = String(fila.colorHex || "#C49994").trim();
@@ -806,7 +814,7 @@ function agruparFilasDeSheet(filas) {
         descripcion:
           respaldo?.descripcion ||
           `${nombre} en talle ${talle}, color ${colorNombre}.`,
-        imagen: respaldo?.imagen || imagen || "",
+        imagen: imagen || respaldo?.imagen || "",
         talles: [],
         colores: [],
         stockPorVariante: {}
@@ -814,6 +822,7 @@ function agruparFilasDeSheet(filas) {
     }
 
     const prod = mapa.get(id);
+    if (categoria) prod.categoria = categoria;
     if (precio > 0) prod.precio = precio;
 
     if (imagen) {
@@ -830,11 +839,17 @@ function agruparFilasDeSheet(filas) {
       prod.talles.push(talle);
     }
 
-    const existeColor = prod.colores.some(
+    const colorExistente = prod.colores.find(
       (c) => c.nombre.toLowerCase() === colorNombre.toLowerCase()
     );
-    if (!existeColor) {
-      prod.colores.push({ nombre: colorNombre, hex: colorHex });
+    if (!colorExistente) {
+      prod.colores.push({
+        nombre: colorNombre,
+        hex: colorHex,
+        imagen: imagen || ""
+      });
+    } else if (imagen && !colorExistente.imagen) {
+      colorExistente.imagen = imagen;
     }
 
     const clave = `${colorNombre}|${talle}`;
