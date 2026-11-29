@@ -8,10 +8,10 @@ const PRODUCTOS_RESPALDO = [
     categoria: "bikinis",
     precio: 20000,
     descripcion: "Bikini triángulo con tiras regulables y bombacha con lazos laterales en talle 90.",
-    imagen: "imgfoto6",
+    imagen: "imgfoto12",
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#1f1f1f", imagen: "imgfoto6" }
+      { nombre: "Negro", hex: "#1f1f1f", imagen: "imgfoto12" }
     ],
     stockPorVariante: {
       "Negro|90": 1
@@ -23,10 +23,10 @@ const PRODUCTOS_RESPALDO = [
     categoria: "bikinis",
     precio: 20000,
     descripcion: "Bikini en tono bordó con detalle metálico al frente y tiras regulables en talle 90.",
-    imagen: "imgfoto7",
+    imagen: "imgfoto11",
     talles: ["90"],
     colores: [
-      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto7" }
+      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto11" }
     ],
     stockPorVariante: {
       "Bordó|90": 1
@@ -38,10 +38,10 @@ const PRODUCTOS_RESPALDO = [
     categoria: "bikinis",
     precio: 20000,
     descripcion: "Bikini verde esmeralda de calce regulable con tiras en cuello y cadera en talle 90.",
-    imagen: "imgfoto8",
+    imagen: "imgfoto13",
     talles: ["90"],
     colores: [
-      { nombre: "Verde", hex: "#1b6b52", imagen: "imgfoto8" }
+      { nombre: "Verde", hex: "#1b6b52", imagen: "imgfoto13" }
     ],
     stockPorVariante: {
       "Verde|90": 1
@@ -84,15 +84,15 @@ const PRODUCTOS_RESPALDO = [
     id: 6,
     nombre: "Conjunto Blanco Encaje",
     categoria: "conjuntos",
-    precio: 30000,
+    precio: 19900,
     descripcion: "Corpiño con aro y colaless de encaje blanco delicado en talle 85.",
-    imagen: "imgfoto11",
+    imagen: "imgfoto7",
     talles: ["85"],
     colores: [
-      { nombre: "Blanco", hex: "#f7f7f7", imagen: "imgfoto11" }
+      { nombre: "Blanco", hex: "#f7f7f7", imagen: "imgfoto7" }
     ],
     stockPorVariante: {
-      "Blanco|85": 5
+      "Blanco|85": 1
     }
   },
   {
@@ -101,10 +101,10 @@ const PRODUCTOS_RESPALDO = [
     categoria: "conjuntos",
     precio: 12600,
     descripcion: "Conjunto en tono fucsia con encaje floral y breteles regulables en talle 95.",
-    imagen: "imgfoto12",
+    imagen: "imgfoto8",
     talles: ["95"],
     colores: [
-      { nombre: "Fucsia", hex: "#e04581", imagen: "imgfoto12" }
+      { nombre: "Fucsia", hex: "#e04581", imagen: "imgfoto8" }
     ],
     stockPorVariante: {
       "Fucsia|95": 1
@@ -112,17 +112,17 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 8,
-    nombre: "Conjunto Verde Encaje",
+     nombre: "Conjunto de Encaje",
     categoria: "conjuntos",
-    precio: 31000,
-    descripcion: "Conjunto verde de encaje con terminaciones delicadas y reguladores en talle 90.",
-    imagen: "imgfoto13",
+    precio: 18900,
+    descripcion: "Conjunto de Encaje verde militar en talle 90",
+    imagen: "imgfoto61",
     talles: ["90"],
     colores: [
-      { nombre: "Verde", hex: "#548c6e", imagen: "imgfoto13" }
+      { nombre: "Verde Militar", hex: "#3b7e26", imagen: "imgfoto61" }
     ],
     stockPorVariante: {
-      "Verde|90": 5
+      "Verde Militar|90": 1
     }
   },
   {
@@ -756,21 +756,6 @@ const PRODUCTOS_RESPALDO = [
 
     }
   },
-  {
-    id: 50,
-    nombre: "Conjunto de Encaje",
-    categoria: "conjuntos",
-    precio: 18900,
-    descripcion: "Conjunto de Encaje verde militar en talle 90",
-    imagen: "imgfoto61",
-    talles: ["90"],
-    colores: [
-      { nombre: "Verde Militar", hex: "#3b7e26", imagen: "imgfoto61" }
-    ],
-    stockPorVariante: {
-      "Verde Militar|90": 1
-    }
-  }
 ];
 
 let PRODUCTOS = [...PRODUCTOS_RESPALDO];
