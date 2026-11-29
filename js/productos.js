@@ -553,19 +553,21 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 37,
-    nombre: "Conjunto de Encaje",
+    nombre: "Conjunto con Pollera",
     categoria: "conjuntos",
-    precio: 15600,
-    descripcion: "Conjunto con portaligas en color bordo en talle 90, y en negro en talle 100",
-    imagen: "imgfoto44",
-    talles: ["90", "100"],
+    precio: 22900,
+    descripcion: "Corpiño triángulo de encaje, colaless y faldita liviana traslúsida en talle 90",
+    imagen: ["imgfoto10","imgfoto60"],
+    talles: ["90"],
     colores: [
-      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto44" },
-      { nombre: "Negro", hex: "#000000", imagen: "imgfoto44" }
+      { nombre: "Negro", hex: "#050505"},
+      { nombre: "Rojo", hex : "#fa0d0d", imagen: "imgfoto60"},
+      { nombre: "Blanco", hex: "#ffffff", imagen: "imgfoto10"}
     ],
     stockPorVariante: {
-      "Bordó|90": 1,
-      "Negro|100": 1
+      "Negro|90": 1,
+      "Rojo|90": 1,
+      "Blanco|90": 1
     }
   },
   {
@@ -738,25 +740,7 @@ const PRODUCTOS_RESPALDO = [
       "Blanco|85": 1
     }
   },
-  {
-    id: 49,
-    nombre: "Conjunto con Pollera",
-    categoria: "conjuntos",
-    precio: 22900,
-    descripcion: "Corpiño triángulo de encaje, colaless y faldita liviana traslúsida en talle 90",
-    imagen: ["imgfoto10","imgfoto60"],
-    talles: ["90"],
-    colores: [
-      { nombre: "Negro", hex: "#050505"},
-      { nombre: "Rojo", hex : "#fa0d0d", imagen: "imgfoto60"},
-      { nombre: "Blanco", hex: "#ffffff", imagen: "imgfoto10"}
-    ],
-    stockPorVariante: {
-      "Negro|90": 1,
-      "Rojo|90": 1,
-      "Blanco|90": 1
-    }
-  },
+  
 ];
 
 let PRODUCTOS = [...PRODUCTOS_RESPALDO];
