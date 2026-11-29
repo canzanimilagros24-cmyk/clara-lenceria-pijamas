@@ -403,8 +403,8 @@ const PRODUCTOS_RESPALDO = [
     talles: ["90", "95"],
     colores: [
       { nombre: "Rosa", hex: "#e7739f", imagen: "imgfoto33" },
-      { nombre: "Rojo", hex: "#ff0000", imagen: "imgfoto51" },
-      { nombre: "Celeste", hex: "#00ffff", imagen: "imgfoto59" }
+      { nombre: "Rojo", hex: "#ff0000", imagen: "imgfoto59" },
+      { nombre: "Celeste", hex: "#00ffff", imagen: "imgfoto51" }
     ],
     stockPorVariante: {
       "Rosa|95": 1,
@@ -740,7 +740,7 @@ const PRODUCTOS_RESPALDO = [
       "Blanco|85": 1
     }
   },
-  
+
 ];
 
 let PRODUCTOS = [...PRODUCTOS_RESPALDO];
