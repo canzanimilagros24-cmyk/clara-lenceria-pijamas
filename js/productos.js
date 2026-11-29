@@ -580,7 +580,7 @@ const PRODUCTOS_RESPALDO = [
       { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto48" }
     ],
     stockPorVariante: {
-      "Blanco|85": 1,
+      "Blanco|85": 2,
       "Blanco|100": 1
     }
   },
