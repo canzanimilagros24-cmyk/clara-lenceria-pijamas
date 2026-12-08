@@ -648,53 +648,110 @@ h2 {
 
 /* Footer */
 .footer {
-  background: var(--cocoa);
+  background: linear-gradient(180deg, var(--cocoa) 0%, #553F36 100%);
   color: var(--cream);
-  padding: 55px 0 30px;
+  padding: 58px 0 28px;
   font-size: 0.93rem;
+  border-top: 4px solid var(--sage);
 }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.footer-columna {
+  background: rgba(250, 244, 229, 0.04);
+  border: 1px solid rgba(255, 232, 214, 0.16);
+  border-radius: 18px;
+  padding: 22px;
 }
 
 .footer h3,
 .footer h4 {
+  font-family: var(--fuente-titulo);
+  font-size: 1.5rem;
   color: var(--peach);
   margin-bottom: 10px;
+  font-weight: 600;
 }
 
-.footer-dato {
-  margin-top: 8px;
+.footer-texto {
+  color: var(--cream);
+  opacity: 0.92;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.footer-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.footer-chip {
+  display: inline-block;
+  background: var(--peach);
+  color: var(--cocoa);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--sage);
 }
 
 .footer-lista {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
+}
+
+.footer-lista li {
+  color: var(--cream);
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(199, 195, 176, 0.25);
+}
+
+.footer-lista li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
 }
 
 .footer-lista a {
   color: var(--peach);
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
+  transition: color 0.2s;
 }
 
 .footer-lista a:hover {
+  color: var(--sage);
   text-decoration: underline;
-  color: #ffffff;
 }
 
 .footer-base {
   margin-top: 34px;
   padding-top: 18px;
-  border-top: 1px solid rgba(255, 232, 214, 0.25);
-  text-align: center;
+  border-top: 1px solid rgba(199, 195, 176, 0.28);
   font-size: 0.85rem;
   color: var(--peach);
+}
+
+.footer-base-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-ciudad {
+  color: var(--sage);
+  font-weight: 500;
 }
 
 /* Drawer Carrito */
