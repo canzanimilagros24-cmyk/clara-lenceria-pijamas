@@ -161,10 +161,11 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 16000,
     descripcion: "Pijama de tela suave en color negro en talle 90",
-    imagen: "imgfoto16",
+    imagen: ["imgfoto16","imgfoto68"],
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#000000", imagen: "imgfoto16" }
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto16" },
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto68" }
     ],
     stockPorVariante: {
       "Negro|90": 1
@@ -338,10 +339,11 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 18000,
     descripcion: "Pijama blanco con flores rosa en talle 5",
-    imagen: "imgfoto28",
+    imagen: ["imgfoto28","imgfoto70"],
     talles: ["5"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto28" }
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto28" },
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto70" }
     ],
     stockPorVariante: {
       "Blanco|5": 1
@@ -450,10 +452,11 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 18000,
     descripcion: "Pijama largo en color amarillo con detalles en color rosa en talle 3, 4 y 6",
-    imagen: "imgfoto36",
+    imagen: ["imgfoto36", "imgfoto69"],
     talles: ["3", "4", "6"],
     colores: [
-      { nombre: "Amarillo", hex: "#FFFF00", imagen: "imgfoto36" }
+      { nombre: "Amarillo", hex: "#FFFF00", imagen: "imgfoto36" },
+      { nombre: "Amarillo", hex: "#ffff00", imagen: "imgfoto69" }
     ],
     stockPorVariante: {
       "Amarillo|3": 1,
@@ -576,10 +579,11 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 16000,
     descripcion: "Pijama blanco con detalles celestes en talle 85 y talle 100",
-    imagen: "imgfoto48",
+    imagen: ["imgfoto48","imgfoto65"],
     talles: ["85", "100"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto48" }
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto48" },
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto65" }
     ],
     stockPorVariante: {
       "Blanco|85": 2,
@@ -622,10 +626,11 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 18000,
     descripcion: "Pijama de tela suave largo blanco en talle 3, 5, y 6",
-    imagen: "imgfoto50",
+    imagen: ["imgfoto50", "imgfoto71"],
     talles: ["3", "5", "6"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto50" }
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto50" },
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto71" }
     ],
     stockPorVariante: {
       "Blanco|3": 1,
@@ -635,18 +640,19 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 42,
-    nombre: "Pijama corto amarillo claro estampado con puntilla y moños",
+    nombre: "Pijama corto marron claro estampado con puntilla y moños",
     categoria: "pijamas",
     precio: 16000,
-    descripcion: "Pijama corto amarillo claro con estampado de florcitas, detalles de puntilla y moñitos negros, en talle 95 y 100",
-    imagen: "imgfoto49",
+    descripcion: "Pijama corto marron claro con estampado de florcitas, detalles de puntilla y moñitos negros, en talle 95 y 100",
+    imagen: ["imgfoto49", "imgfoto67"],
     talles: ["95", "100"],
     colores: [
-      { nombre: "Amarillo claro", hex: "#f0c96f", imagen: "imgfoto49" }
+      { nombre: "Marron claro", hex: "#a0522d", imagen: "imgfoto49" },
+      { nombre: "Marron claro", hex: "#a0522d", imagen: "imgfoto67" }
     ],
     stockPorVariante: {
-      "Amarillo claro|95": 1,
-      "Amarillo claro|100": 1
+      "Marron claro|95": 1,
+      "Marron claro|100": 1
     }
   },
   {
@@ -685,10 +691,11 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 16000,
     descripcion: "Conjunto de pijama corto blanco con estampado de florcitas rojas, detalles de puntilla y moñitos rojos, en talle 90 y 95",
-    imagen: "imgfoto54",
+    imagen: ["imgfoto54", "imgfoto66"],
     talles: ["90", "95"],
     colores: [
-      { nombre: "Blanco con detalles rojos", hex: "#ffffff", imagen: "imgfoto54" }
+      { nombre: "Blanco con detalles rojos", hex: "#ffffff", imagen: "imgfoto54" },
+      { nombre: "Blanco con detalles rojos", hex: "#ffffff", imagen: "imgfoto66" }
     ],
     stockPorVariante: {
       "Blanco con detalles rojos|90": 1,
@@ -740,7 +747,69 @@ const PRODUCTOS_RESPALDO = [
       "Blanco|85": 1
     }
   },
-
+  {
+    id: 49,
+    nombre: "Conjunto de encaje fresa",
+    categoria: "conjuntos",
+    precio: 24000,
+    descripcion: "Conjunto de encaje fresa con corpiño con aro y bombacha colaless regulable, en talle 95",
+    imagen: "imgfoto6",
+    talles: ["95"],
+    colores: [
+      { nombre: "Fresa", hex: "#ff4d6d", imagen: "imgfoto6" }
+    ],
+    stockPorVariante: {
+      "Fresa|95": 1
+    }
+  },
+  {
+    id: 50,
+    nombre: "Conjunto de encaje con aro",
+    categoria: "conjuntos",
+    precio: 20900,
+    descripcion: "Conjunto de encaje con aro y bombacha colaless regulable en color negro, en talle 90",
+    imagen: "imgfoto62",
+    talles: ["90"],
+    colores: [
+      { nombre: "Negro", hex: "#000000", imagen: "imgfoto62" }
+    ],
+    stockPorVariante: {
+      "Negro|90": 1
+    }
+  },
+  {
+    id: 51,
+    nombre:"Pijama Rosa con detalles en Amarillo",
+    categoria: "pijamas",
+    precio: 18000,
+    descripcion: "Pijama rosa con detalles en amarillo, en talle 4, 5 y 6",
+    imagen: ["imgfoto63", "imgfoto64"],
+    talles: ["4", "5", "6"],
+    colores: [
+      { nombre: "Rosa", hex: "#ff69b4", imagen: "imgfoto63" },
+      { nombre: "Rosa" ,hex: "#ff69b4", imagen: "imgfoto64"}
+    ],
+    stockPorVariante: {
+      "Rosa|4": 1,
+      "Rosa|5": 1,
+      "Rosa|6": 1,
+    }
+  },
+  {
+    id: 52,
+    nombre: "Conjunto Blanco de encaje transaparente con arco",
+    categoria: "conjunto",
+    precio: 18000,
+    descripcion: "Conjunto blanco de encaje transaparente con arco, en talle 90",
+    imagen: "imgfoto72",
+    talles: "90",
+    colores: [
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto72" },
+    ],
+    stockPorVariante: {
+      "Blanco|90": 1
+    }
+  }
 ];
 
 let PRODUCTOS = [...PRODUCTOS_RESPALDO];
