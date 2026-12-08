@@ -25,9 +25,9 @@ const IMAGEN_PLACEHOLDER =
   "data:image/svg+xml;charset=UTF-8," +
   encodeURIComponent(`
     <svg xmlns="http://www.w3.org/2000/svg" width="400" height="450" viewBox="0 0 400 450">
-      <rect width="400" height="450" fill="#EDDCCE"/>
-      <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#5c463e" font-family="sans-serif" font-size="18" font-weight="600">Clara Lencería &amp; Pijamas</text>
-      <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#8c736b" font-family="sans-serif" font-size="14">Foto próximamente</text>
+      <rect width="400" height="450" fill="#F6E6E8"/>
+      <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#5C4642" font-family="sans-serif" font-size="18" font-weight="600">Clara Lencería &amp; Pijamas</text>
+      <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#8B736E" font-family="sans-serif" font-size="14">Foto próximamente</text>
     </svg>
   `);
 
@@ -180,17 +180,19 @@ function obtenerProductosFiltrados() {
         ? favoritos.includes(prod.id)
         : catProd === categoriaActual);
 
+    const tallesLista = Array.isArray(prod.talles) ? prod.talles : [prod.talles].filter(Boolean);
     const coincideTalle =
       talleActual === "todos" ||
-      (prod.talles || []).some((t) => String(t).toLowerCase() === talleActual.toLowerCase());
+      tallesLista.some((t) => String(t).toLowerCase() === talleActual.toLowerCase());
 
+    const coloresLista = Array.isArray(prod.colores) ? prod.colores : [];
     const coincideTexto =
       !busqueda ||
       String(prod.nombre || "").toLowerCase().includes(busqueda) ||
       String(prod.descripcion || "").toLowerCase().includes(busqueda) ||
       catProd.includes(busqueda) ||
-      (prod.talles || []).some((t) => String(t).toLowerCase().includes(busqueda)) ||
-      (prod.colores || []).some((c) => String(c.nombre || "").toLowerCase().includes(busqueda));
+      tallesLista.some((t) => String(t).toLowerCase().includes(busqueda)) ||
+      coloresLista.some((c) => String(c.nombre || "").toLowerCase().includes(busqueda));
 
     return coincideCategoria && coincideTalle && coincideTexto;
   });
@@ -238,10 +240,12 @@ function renderizarProductos() {
     const card = document.createElement("article");
     card.className = "card-producto";
 
+    const tallesArr = Array.isArray(producto.talles) && producto.talles.length > 0
+      ? producto.talles
+      : ["Único"];
     const colorInicial =
       producto.colores && producto.colores[0] ? producto.colores[0].nombre : "Único";
-    const talleInicial =
-      producto.talles && producto.talles[0] ? producto.talles[0] : "Único";
+    const talleInicial = tallesArr[0];
     const rutaImg = resolverRutaImagen(producto.imagen);
     const esFavorito = favoritos.includes(producto.id);
     const { promedio, cantidad } = obtenerPromedioRating(producto.id);
@@ -260,7 +264,7 @@ function renderizarProductos() {
       )
       .join("");
 
-    const opcionesTalleHTML = (producto.talles || ["Único"])
+    const opcionesTalleHTML = tallesArr
       .map((talle) => `<option value="${talle}">Talle ${talle}</option>`)
       .join("");
 
@@ -312,7 +316,7 @@ function renderizarProductos() {
 
       if (textoStockEl) {
         textoStockEl.textContent = texto;
-        textoStockEl.style.color = agotado ? "#b83b5e" : "#5c463e";
+        textoStockEl.style.color = agotado ? "#C25E74" : "#5C4642";
       }
 
       if (btnAgregar) {
@@ -635,12 +639,15 @@ function abrirModalProducto(producto, colorInicial, talleInicial) {
   const coloresContainer = document.getElementById("modal-colores-container");
   coloresContainer.innerHTML = "";
 
+  const tallesArr = Array.isArray(producto.talles) && producto.talles.length > 0
+    ? producto.talles
+    : ["Único"];
   const selectTalle = document.getElementById("modal-talle");
-  selectTalle.innerHTML = (producto.talles || ["Único"])
+  selectTalle.innerHTML = tallesArr
     .map((talle) => `<option value="${talle}">Talle ${talle}</option>`)
     .join("");
 
-  if (talleInicial && (producto.talles || []).includes(talleInicial)) {
+  if (talleInicial && tallesArr.includes(talleInicial)) {
     selectTalle.value = talleInicial;
   }
 
@@ -661,7 +668,7 @@ function abrirModalProducto(producto, colorInicial, talleInicial) {
 
     if (stockLabelModal) {
       stockLabelModal.textContent = texto;
-      stockLabelModal.style.color = agotado ? "#b83b5e" : "#5c463e";
+      stockLabelModal.style.color = agotado ? "#C25E74" : "#5C4642";
     }
     if (btnAgregarModal) {
       btnAgregarModal.disabled = agotado;
@@ -700,7 +707,11 @@ function abrirModalProducto(producto, colorInicial, talleInicial) {
 }
 
 function cerrarModalProducto() {
-  document.getElementById("modal-producto")?.classList.remove("activo");
+  const modal = document.getElementById("modal-producto");
+  if (modal) {
+    modal.classList.remove("activo");
+    modal.scrollTop = 0;
+  }
   productoModalActual = null;
 }
 
@@ -890,7 +901,12 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("btn-cerrar-carrito")?.addEventListener("click", cerrarCarrito);
   document.getElementById("overlay-carrito")?.addEventListener("click", cerrarCarrito);
 
-  document.getElementById("btn-cerrar-modal")?.addEventListener("click", cerrarModalProducto);
+  document.addEventListener("click", (e) => {
+    if (e.target.closest("#btn-cerrar-modal")) {
+      cerrarModalProducto();
+    }
+  });
+
   document.getElementById("modal-producto")?.addEventListener("click", (e) => {
     if (e.target.id === "modal-producto") cerrarModalProducto();
   });
@@ -911,28 +927,19 @@ document.addEventListener("DOMContentLoaded", async () => {
     const envio = document.getElementById("medio-envio")?.value || "Uber Moto (Córdoba Capital)";
     const pago = document.getElementById("medio-pago")?.value || "A coordinar";
 
-    let mensaje = "✨🌸 ¡Hola *Clara Lencería & Pijamas*! 🌸✨\n";
-    mensaje += "Estuve chusmeando el catálogo y me enamoré de estas prendas 😍🛍️:\n\n";
-
+    let mensaje = "Hola Clara Lencería & Pijamas! Quiero consultar por este pedido:\n\n";
     let total = 0;
-    let totalPrendas = 0;
 
     carrito.forEach((item, index) => {
       const subtotal = item.precio * item.cantidad;
       total += subtotal;
-      totalPrendas += item.cantidad;
-      mensaje += `${index + 1}. *${item.nombre}*\n`;
-      mensaje += `   📏 *Talle:* ${item.talle}  |  🎨 *Color:* ${item.color}\n`;
-      mensaje += `   🔢 *Cantidad:* ${item.cantidad}  |  💵 *Subtotal:* ${formatearPrecio(subtotal)}\n\n`;
+      mensaje += `${index + 1}. ${item.nombre} — Talle ${item.talle}, ${item.color} (x${item.cantidad}): ${formatearPrecio(subtotal)}\n`;
     });
 
-    mensaje += "──────────────────────\n";
-    mensaje += `👗 *Total de prendas:* ${totalPrendas}\n`;
-    mensaje += `🛵 *Entrega:* ${envio}\n`;
-    mensaje += `💳 *Medio de pago:* ${pago}\n`;
-    mensaje += `💰 *TOTAL A PAGAR: ${formatearPrecio(total)}*\n`;
-    mensaje += "──────────────────────\n\n";
-    mensaje += "¿Me confirman si hay stock y coordinamos el Uber Moto? ¡Muchas gracias! 🥰💖";
+    mensaje += `\nTotal: ${formatearPrecio(total)}\n`;
+    mensaje += `Entrega: ${envio}\n`;
+    mensaje += `Pago: ${pago}\n\n`;
+    mensaje += "¿Hay stock disponible?";
 
     window.open(crearUrlWhatsApp(mensaje), "_blank", "noopener,noreferrer");
   });

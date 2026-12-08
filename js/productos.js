@@ -19,17 +19,17 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 2,
-    nombre: "Bikini Triángulo Bordó",
+    nombre: "Bikini Triángulo Ciruela",
     categoria: "bikinis",
     precio: 20000,
     descripcion: "Bikini en tono bordó con detalle metálico al frente y tiras regulables en talle 90.",
     imagen: "imgfoto11",
     talles: ["90"],
     colores: [
-      { nombre: "Bordó", hex: "#6e2330", imagen: "imgfoto11" }
+      { nombre: "Ciruela", hex: "#6e2330", imagen: "imgfoto11" }
     ],
     stockPorVariante: {
-      "Bordó|90": 1
+      "Ciruela|90": 1
     }
   },
   {
@@ -49,7 +49,7 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 4,
-     nombre: "Bikini triángulo a lunares",
+    nombre: "Bikini triángulo Lunares",
     categoria: "bikinis",
     precio: 23000,
     descripcion: "Bikini blanca estampada con lunares negros, corpiño triángulo para atar al cuello y bombacha vedetina/colaless cavada, en talle 1",
@@ -112,7 +112,7 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 8,
-     nombre: "Conjunto de Encaje",
+    nombre: "Conjunto de Encaje",
     categoria: "conjuntos",
     precio: 18900,
     descripcion: "Conjunto de Encaje verde militar en talle 90",
@@ -161,7 +161,7 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 16000,
     descripcion: "Pijama de tela suave en color negro en talle 90",
-    imagen: ["imgfoto16","imgfoto68"],
+    imagen: ["imgfoto16", "imgfoto68"],
     talles: ["90"],
     colores: [
       { nombre: "Negro", hex: "#000000", imagen: "imgfoto16" },
@@ -339,7 +339,7 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 18000,
     descripcion: "Pijama blanco con flores rosa en talle 5",
-    imagen: ["imgfoto28","imgfoto70"],
+    imagen: ["imgfoto28", "imgfoto70"],
     talles: ["5"],
     colores: [
       { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto28" },
@@ -560,12 +560,12 @@ const PRODUCTOS_RESPALDO = [
     categoria: "conjuntos",
     precio: 22900,
     descripcion: "Corpiño triángulo de encaje, colaless y faldita liviana traslúsida en talle 90",
-    imagen: ["imgfoto10","imgfoto60"],
+    imagen: ["imgfoto10", "imgfoto60"],
     talles: ["90"],
     colores: [
-      { nombre: "Negro", hex: "#050505"},
-      { nombre: "Rojo", hex : "#fa0d0d", imagen: "imgfoto60"},
-      { nombre: "Blanco", hex: "#ffffff", imagen: "imgfoto10"}
+      { nombre: "Negro", hex: "#050505" },
+      { nombre: "Rojo", hex: "#fa0d0d", imagen: "imgfoto60" },
+      { nombre: "Blanco", hex: "#ffffff", imagen: "imgfoto10" }
     ],
     stockPorVariante: {
       "Negro|90": 1,
@@ -579,7 +579,7 @@ const PRODUCTOS_RESPALDO = [
     categoria: "pijamas",
     precio: 16000,
     descripcion: "Pijama blanco con detalles celestes en talle 85 y talle 100",
-    imagen: ["imgfoto48","imgfoto65"],
+    imagen: ["imgfoto48", "imgfoto65"],
     talles: ["85", "100"],
     colores: [
       { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto48" },
@@ -779,7 +779,7 @@ const PRODUCTOS_RESPALDO = [
   },
   {
     id: 51,
-    nombre:"Pijama Rosa con detalles en Amarillo",
+    nombre: "Pijama Rosa con detalles en Amarillo",
     categoria: "pijamas",
     precio: 18000,
     descripcion: "Pijama rosa con detalles en amarillo, en talle 4, 5 y 6",
@@ -787,24 +787,24 @@ const PRODUCTOS_RESPALDO = [
     talles: ["4", "5", "6"],
     colores: [
       { nombre: "Rosa", hex: "#ff69b4", imagen: "imgfoto63" },
-      { nombre: "Rosa" ,hex: "#ff69b4", imagen: "imgfoto64"}
+      { nombre: "Rosa", hex: "#ff69b4", imagen: "imgfoto64" }
     ],
     stockPorVariante: {
       "Rosa|4": 1,
       "Rosa|5": 1,
-      "Rosa|6": 1,
+      "Rosa|6": 1
     }
   },
   {
     id: 52,
     nombre: "Conjunto Blanco de encaje transaparente con arco",
-    categoria: "conjunto",
+    categoria: "conjuntos",
     precio: 18000,
     descripcion: "Conjunto blanco de encaje transaparente con arco, en talle 90",
     imagen: "imgfoto72",
-    talles: "90",
+    talles: ["90"],
     colores: [
-      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto72" },
+      { nombre: "Blanco", hex: "#FFFFFF", imagen: "imgfoto72" }
     ],
     stockPorVariante: {
       "Blanco|90": 1
